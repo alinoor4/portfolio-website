@@ -188,7 +188,7 @@ export function Picker({
 // Counts a stat up to its printed value, keeping its format ("0.9608", "9.3×", "970+").
 function countUp(el: Element) {
   const printed = el.textContent ?? "";
-  const digits = printed.match(/[d.]+/)?.[0];
+  const digits = printed.match(/[\d.]+/)?.[0];
   if (!digits) return;
   const decimals = digits.split(".")[1]?.length ?? 0;
   const start = performance.now();

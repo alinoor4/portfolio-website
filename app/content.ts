@@ -23,7 +23,7 @@ export const sections: { title: string; intro: string; projects: Project[] }[] =
         name: "Search ranking research at FlyRank",
         context: "ML internship capstone, 8 weeks",
         summary:
-          "I analyzed ranking signals for more than 10,000 URLs across 30 client domains, then trained models to score which pages are worth an editor's time. Trained on 22 domains and tested on 8 they never saw, gradient boosting reached 100% Precision@50, against 86% for the rule-based baseline.",
+          "I analyzed ranking signals for more than 10,000 URLs across 30 client domains, then trained models to score which pages are worth an editor's time. Trained on 22 domains and tested on 8 they never saw, gradient boosting reached a ROC-AUC of 0.961, against 0.949 for logistic regression and 0.910 for the rule-based baseline.",
         results: [
           ["0.9608", "ROC-AUC"],
           ["9.3×", "More clicks per review hour"],

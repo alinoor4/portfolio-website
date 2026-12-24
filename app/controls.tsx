@@ -53,7 +53,7 @@ export function Nav() {
             aria-current={active === "engineering" ? "location" : undefined}
             className={`hidden sm:inline-block ${navLink}`}
           >
-            Backend
+            Software
           </a>
         </nav>
 

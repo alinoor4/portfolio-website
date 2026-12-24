@@ -1,6 +1,6 @@
 # Ali Noor — Portfolio
 
-Personal portfolio for my work in machine learning research, AI agents, LLM security and backend engineering. The design is a restrained Renaissance theme: real public-domain artwork, gold line-work section headers and a walnut-and-vellum palette, with plain technical copy.
+Personal portfolio for my work in machine learning research, AI agents, LLM security and software engineering. The design is a restrained Renaissance theme: real public-domain artwork, gold line-work section headers and a walnut-and-vellum palette, with plain technical copy.
 
 **Live site:** [alinoor-portfolio.vercel.app](https://alinoor-portfolio.vercel.app/)
 
@@ -9,9 +9,9 @@ Personal portfolio for my work in machine learning research, AI agents, LLM secu
 | Section | Content |
 | --- | --- |
 | Hero | Name, tagline, links, Raphael's *The School of Athens* as the backdrop |
-| Folio I · Machine Learning & Research | FlyRank search ranking, grokking replication, computer vision lab series, linear regression from scratch |
-| Folio II · Agents & LLM Security | Project Learner AI, SubKiller, Squeeze, secure LLM gateway |
-| Folio III · Software Engineering | Little Lemon API, movie inventory app, earlier work |
+| Folio I · Machine Learning & Research | FlyRank search ranking, grokking study, malaria forecasting in Sindh, computer vision lab series |
+| Folio II · Agents & LLM Security | Project Learner AI, secure LLM gateway, LogLeak, SubKiller, Squeeze |
+| Folio III · Software Engineering | Smart Vertical Farm, LEDGR, Game Sense |
 | Folio IV · Technical Stack & Education | Tools by category, engineering pipeline, education and training |
 | Contact | Email (with copy button), GitHub, LinkedIn |
 

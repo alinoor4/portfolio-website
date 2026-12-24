@@ -28,7 +28,7 @@ import winch from "../public/art/relics/winch.webp";
 import wheelwork from "../public/art/relics/wheelwork.webp";
 import wing from "../public/art/relics/wing.webp";
 import vitruvianMan from "../public/art/vitruvian-man.jpg";
-import { earlier, email, github, linkedin, type Project, sections, splitTools, tools } from "./content";
+import { email, github, linkedin, type Project, sections, splitTools, tools } from "./content";
 import { Candlelight, CopyEmail, Nav, Picker, Reveals } from "./controls";
 
 const order = (i: number) => ({ "--i": i }) as CSSProperties;
@@ -63,7 +63,7 @@ const accents = {
 const stackMeta = [
   { span: half, accent: accents.gold.text, subtitle: "General-purpose, systems and scripting languages" },
   { span: half, accent: accents.lapis.text, subtitle: "Model training, computer vision and data analysis" },
-  { span: third, accent: accents.sanguine.text, subtitle: "REST services, streaming interfaces and web apps" },
+  { span: third, accent: accents.sanguine.text, subtitle: "REST services, streaming interfaces, web and mobile apps" },
   { span: third, accent: accents.lapis.text, subtitle: "Relational and document databases" },
   { span: third, accent: accents.gold.text, subtitle: "Containers, version control and cloud deployment" },
 ] as const;
@@ -263,7 +263,7 @@ function Gate({
 }
 
 export default function Home() {
-  const [research, systems, backend] = sections;
+  const [research, systems, software] = sections;
 
   return (
     <div id="top" className="surface relative overflow-x-clip text-[#f4ead5]">
@@ -424,7 +424,7 @@ export default function Home() {
             number="III"
             label="Software Engineering"
             labelColor="text-[#e8c97a]"
-            title="Backend Engineering"
+            title="Desktop, Mobile &amp; Web"
             art={flyingMachine}
             artClass="object-cover object-[50%_45%]"
             flip
@@ -438,48 +438,13 @@ export default function Home() {
             <Relic src={batwing} depth={-66} seconds={9} className="top-6 right-[29%] w-28 opacity-40" />
             <Relic src={catapult} depth={58} seconds={11} className="bottom-2 -left-24 w-40 opacity-40" />
             <p data-reveal="" className={lead}>
-              {backend.intro} Earlier projects in Python, Java and T-SQL are listed with them.
+              {software.intro}
             </p>
 
-            <Picker
-              label="Software engineering projects"
-              tone={accents.gold.text}
-              tabs={[
-                ...tabsFor(backend.projects),
-                { numeral: "III", name: "Earlier work", note: `${earlier.length} projects` },
-              ]}
-            >
-              {backend.projects.map((project, i) => (
+            <Picker label="Software engineering projects" tone={accents.gold.text} tabs={tabsFor(software.projects)}>
+              {software.projects.map((project, i) => (
                 <ProjectCard key={project.name} project={project} index={i} accent="gold" />
               ))}
-
-              <article data-reveal="" style={order(1)} className={tile}>
-                <div className="flex items-start justify-between gap-4">
-                  <span aria-hidden="true" className={`${numeral} ${accents.gold.text}`}>
-                    III
-                  </span>
-                  <span className={badge}>{earlier.length} projects</span>
-                </div>
-                <h3 className="font-display mt-5 text-2xl font-bold tracking-[-0.01em] text-[#f4ead5]">Earlier work</h3>
-                <ul className="mt-3 divide-y divide-[#d4af37]/15">
-                  {earlier.map(([name, detail, href]) => (
-                    <li key={name}>
-                      <a
-                        href={href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="group flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5 py-3 transition-colors duration-150 ease-out hover:text-[#e8c97a]"
-                      >
-                        <span className="text-sm font-medium sm:text-base">{name}</span>
-                        <span className="flex items-center gap-2.5">
-                          <span className={badge}>{detail}</span>
-                          <ArrowUpRight className="size-3.5 text-[#c8b89b] transition-transform duration-150 ease-out group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#e8c97a]" />
-                        </span>
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </article>
             </Picker>
           </div>
         </section>
@@ -505,7 +470,7 @@ export default function Home() {
             <Relic src={tank} depth={-54} seconds={12} className="bottom-[20%] -right-28 w-40 opacity-35" />
             <p data-reveal="" className={lead}>
               The languages, libraries, frameworks, databases and infrastructure I use across research notebooks,
-              agent pipelines and production backends.
+              agent pipelines and applications.
             </p>
 
             {tools.map(([group, items], idx) => {

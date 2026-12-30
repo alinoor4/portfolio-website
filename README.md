@@ -9,7 +9,7 @@ Personal portfolio for my work in machine learning research, AI agents, LLM secu
 | Section | Content |
 | --- | --- |
 | Hero | Name, tagline, links, Raphael's *The School of Athens* as the backdrop |
-| Folio I · Machine Learning & Research | FlyRank search ranking, grokking study, malaria forecasting in Sindh, computer vision lab series |
+| Folio I · Machine Learning & Research | FlyRank search ranking, grokking study, malaria forecasting in Sindh, particle-jet classifier compression, computer vision lab series |
 | Folio II · Agents & LLM Security | Project Learner AI, secure LLM gateway, LogLeak, SubKiller, Squeeze |
 | Folio III · Software Engineering | Smart Vertical Farm, LEDGR, Game Sense |
 | Folio IV · Technical Stack & Education | Tools by category, engineering pipeline, education and training |

@@ -1,4 +1,4 @@
-# Ali Noor — Portfolio
+# My Portfolio
 
 Personal portfolio for my work in machine learning research, AI agents, LLM security and software engineering. The design is a restrained Renaissance theme: real public-domain artwork, gold line-work section headers and a walnut-and-vellum palette, with plain technical copy.
 
